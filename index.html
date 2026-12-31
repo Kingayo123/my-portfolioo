@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal developer portfolio showcasing projects, skills, and contact information.">
+  <title>Ayinde Ayomide | Developer Portfolio</title>
+
+  <!-- Link to external stylesheet (CSS will be added later) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#hero">Ayinde Ayomide</a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <p>Hi, my name is</p>
+      <h1>Ayinde Ayomide</h1>
+      <h2>Web Developer, Networker &amp; Problem Solver</h2>
+      <p>
+        I build clean, accessible, and responsive websites using modern web technologies.
+      </p>
+      <p>I also build and configure local networks</p>
+      <a href="#projects">View My Projects</a>
+      <a href="#contact">Get in Touch</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+      I’m a Computer Science graduate with a passion for technology, software development, and computer networking. I enjoy building web experiences, exploring how systems communicate, and understanding the infrastructure that keeps digital services running. 
+      </p>
+      <p>
+        When I am not coding or networking, I enjoy exploring open-source projects, reading about software
+        design, and building small experiments to sharpen my skills.</p>
+        <p>I’m continuously expanding my technical skills and exploring ways to combine development and networking to create practical technology solutions
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div>
+        <h3>Frontend</h3>
+        <ul>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Networking &amp; Infrastructure</h3>
+        <ul>
+          <li>Cisco Packet Tracer</li>
+          <li>TCP/IP</li>
+          <li>Routing &amp; Switching</li>
+          <li>VLANs</li>
+          <li>DHCP</li>
+          <li>DNS</li>
+          <li>Subnetting</li>
+          <li>Wireshark</li>
+          <li>Nmap</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Tools &amp; Workflow</h3>
+        <ul>
+          <li>Git &amp; GitHub</li>
+          <li>VS Code</li>
+          <li>Command Line</li>
+          <li>Browser DevTools</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article>
+        <h3>Fish Classification system</h3>
+        <p>
+          A machine-learning project designed to classify fish images into different categories using image recognition.
+        </p>
+        <div class="project-tech">
+          <strong>Technologies:</strong>
+          <ul class="tech-tags">
+            <li>Python</li>
+            <li>TensorFlow</li>
+            <li>Keras</li>
+          </ul>
+        </div>
+        <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Source Code</a>
+      </article>
+
+      <article>
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          A personal website showcasing my background, technical skills, projects and professional interests.
+        </p>
+        <div class="project-tech">
+          <strong>Technologies:</strong>
+          <ul class="tech-tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+        <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Source Code</a>
+      </article>
+
+      <article>
+        <h3>Network Security lab</h3>
+        <p>
+          A practical cybersecurity lab exploring network scanning, service discovery and vulnerability analysis in a controlled environment.
+        </p>
+        <div class="project-tech">
+          <strong>Technologies:</strong>
+          <ul class="tech-tags">
+            <li>Kali Linux</li>
+            <li>Nmap</li>
+            <li>Wireshark</li>
+            <li>VirtualBox</li>
+          </ul>
+        </div>
+        <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">Source Code</a>
+      </article>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>
+        Have a question, project idea, or opportunity? Send me a message using the form below
+        or reach out directly.
+      </p>
+
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <address>
+        <p>Email: <a href="mailto:ayindeayomide308@gmail.com">ayindeayomide308@gmail.com</a></p>
+        <p>
+          <a href="https://github.com/Kingayo123" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://www.linkedin.com/in/ayomide-ayinde-34584530a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </address>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Ayinde Ayomide. All rights reserved.</p>
+    <a href="#hero">Back to top</a>
+  </footer>
+
+  <!-- Link to external JavaScript file (JavaScript will be added later) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
